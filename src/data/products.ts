@@ -1,6 +1,6 @@
 export const shop = {
   brand: "CỬA HÀNG SỨC KHỎE VÀNG",
-  hotline: "0769992333"
+  hotline: "0769992333",
   address: "39 Nguyễn Hữu Huân, Nha Trang, Khánh Hòa",
   shippingFee: 30000, // phí giả định, sửa tại đây
 };
