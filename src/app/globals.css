@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@theme { --color-plum:#4b1d46; --color-gold:#c99a2e; --color-cream:#fbf7ee; --font-sans:"Be Vietnam Pro",system-ui,sans-serif; }
+html{scroll-behavior:smooth} section[id]{scroll-margin-top:5rem}
+body{background:var(--color-cream);color:#2b1a29}
+.btn{display:inline-block;border-radius:999px;padding:.8rem 1.5rem;font-weight:700;background:var(--color-gold);color:#2b1028;text-align:center}
+.btn:disabled{opacity:.5}
+.field{width:100%;border:1px solid #cbb9a0;border-radius:.6rem;padding:.8rem;background:#fff;font-size:16px}
+.wrap{max-width:68rem;margin:auto;padding:3rem 1.25rem}
