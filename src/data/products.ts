@@ -10,7 +10,7 @@ export const products = [
     ingredients: ["Collagen type II", "Glucosamine", "Vitamin C", "Vitamin D3", "HMO", "Colostrum"] },
   { id: "cena", name: "Dr.Cena – Dinh dưỡng hỗ trợ đường huyết", price: 670000, weight: "800g", image: "/images/cena.jpg",
     description: "Sản phẩm dinh dưỡng 800g, công thức có đạm đậu nành và Palatinose.",
-    ingredients: ["Nattokinase 2.000 FU", "MUFA", "PUFA", "CA", "Lysine", "Taurine", "Đạm đậu nành", "Palatinose", "HMO", "Colostrum", "FOS"] },
+    ingredients: ["Nattokinase 2.000 FU", "MUFA", "PUFA", "CA", "Lysine", "Taurine", "Đạm đậu nành", "Palatinose", "HMO", "Colostrum", "FOS"] }
 ];
 ];
 export const vnd = (n: number) => n.toLocaleString("vi-VN") + "đ";
