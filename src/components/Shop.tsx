@@ -62,7 +62,6 @@ export default function Shop() {
           <div>
             <h1 className="text-3xl font-extrabold leading-tight md:text-5xl">BỘ ĐÔI DINH DƯỠNG CHĂM SÓC SỨC KHỎE</h1>
             <p className="mt-4 text-lg">Giải pháp bổ sung dinh dưỡng cho xương khớp và chăm sóc sức khỏe toàn diện.</p>
-            <p className="mt-4 text-2xl font-extrabold text-gold">{products.map(p => vnd(p.price)).join(" và ")}</p>
             <div className="mt-6 flex flex-wrap gap-3"><a className="btn" href="#dat-hang">Đặt hàng</a><a className="btn !bg-cream" href="#san-pham">Xem sản phẩm</a></div>
           </div>
           <div className="flex">{products.map(p => <img key={p.id} src={p.image} alt={`Hộp ${p.name} ${p.weight}`} width={400} height={480} fetchPriority="high" className="h-auto w-1/2" />)}</div>
