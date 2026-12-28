@@ -12,5 +12,4 @@ export const products = [
     description: "Sản phẩm dinh dưỡng 800g, công thức có đạm đậu nành và Palatinose.",
     ingredients: ["Nattokinase 2.000 FU", "MUFA", "PUFA", "CA", "Lysine", "Taurine", "Đạm đậu nành", "Palatinose", "HMO", "Colostrum", "FOS"] }
 ];
-];
 export const vnd = (n: number) => n.toLocaleString("vi-VN") + "đ";
