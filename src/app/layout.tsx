@@ -6,7 +6,7 @@ const description = "Đặt mua Dr. NANE GOLD Xương & Khớp và Dr.Cena, hộ
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
   title, description, alternates: { canonical: "/" },
-  openGraph: { title, description, url: "/", type: "website", locale: "vi_VN" },
+  openGraph: { title, description, url: "/src/app/opengraph-image.jpg", type: "website", locale: "vi_VN" },
 };
 const ga = process.env.NEXT_PUBLIC_GA_ID, px = process.env.NEXT_PUBLIC_PIXEL_ID;
 export default function Layout({ children }: { children: React.ReactNode }) {
